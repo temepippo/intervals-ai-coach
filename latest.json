@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-29T02:40:13.954797",
+    "last_updated": "2026-11-29T11:00:04.564326",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -218,10 +218,10 @@
       }
     },
     "current_metrics": {
-      "weight_kg": 97.1,
+      "weight_kg": 95.5,
       "display": {
         "weight": {
-          "value": 97.1,
+          "value": 95.5,
           "unit": "kg"
         }
       },
@@ -247,7 +247,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 91,
+      "steps": 7936,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -258,17 +258,17 @@
       "readiness": null
     },
     "weight": {
-      "weight_latest_kg": 97.1,
-      "weight_latest_date": "2026-11-26",
-      "wkg_current": 2.23,
+      "weight_latest_kg": 95.5,
+      "weight_latest_date": "2026-11-29",
+      "wkg_current": 2.27,
       "wkg_ftp_source": "tested",
       "ftp_setting_date": "2026-10-12",
       "wkg_block_start": 2.22,
-      "wkg_block_end": 2.23,
-      "wkg_block_delta": 0.01,
+      "wkg_block_end": 2.27,
+      "wkg_block_delta": 0.05,
       "display": {
         "weight_latest": {
-          "value": 97.1,
+          "value": 95.5,
           "unit": "kg"
         }
       }
@@ -476,7 +476,7 @@
     "p_max": 731,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-29T02:40:13.953582",
+    "calculation_timestamp": "2026-11-29T11:00:04.563407",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -748,9 +748,12 @@
     },
     {
       "date": "2026-11-29",
-      "weight_kg": null,
+      "weight_kg": 95.5,
       "display": {
-        "weight": null
+        "weight": {
+          "value": 95.5,
+          "unit": "kg"
+        }
       },
       "resting_hr": 55,
       "hrv_rmssd": 50.0,
@@ -778,7 +781,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 91,
+      "steps": 7936,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
